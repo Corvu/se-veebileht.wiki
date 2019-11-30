@@ -11,3 +11,5 @@ Team members:
 
 This repository contains all files related to the project.
 Link: [deployment on GitHub](https://corvu.github.io/se-veebileht/) and on [UT website](https://kodu.ut.ee/~savelii/index.html)
+
+[Click here to read description of pages](https://github.com/Corvu/se-veebileht/wiki/Pages-description)
