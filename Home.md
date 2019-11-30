@@ -6,7 +6,7 @@ The project is a company page.
 
 
 Team members: 
-* Saveliy Vorontcov (was responsible for creating the main page and the projects page)
+* Savelii Vorontcov (was responsible for creating the main page and the projects page)
 * Aleksei Parm (was responsible for creating the blog page and the contacts page)
 
 This repository contains all files related to the project.
