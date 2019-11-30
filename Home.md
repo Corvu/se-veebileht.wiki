@@ -10,4 +10,4 @@ Team members:
 * Aleksei Parm (was responsible for creating the blog page and the contacts page)
 
 This repository contains all files related to the project.
-Link: [click here](https://corvu.github.io/se-veebileht/) and [another one](https://kodu.ut.ee/~savelii/index.html)
+Link: [deployment on GitHub](https://corvu.github.io/se-veebileht/) and on [UT website](https://kodu.ut.ee/~savelii/index.html)
